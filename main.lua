@@ -1,3 +1,5 @@
+-- Matcha fix: Matcha's error() only prints and keeps running; the obfuscator needs it to throw.
+local error = function(msg, _) assert(false, msg) end
 --[[
  .____                  ________ ___.    _____                           __                
  |    |    __ _______   \_____  \\_ |___/ ____\_ __  ______ ____ _____ _/  |_  ___________ 
